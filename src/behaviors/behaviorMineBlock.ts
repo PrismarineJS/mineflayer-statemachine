@@ -62,15 +62,18 @@ export class BehaviorMineBlock implements StateBehavior {
           this.isFinished = true
         }).catch(err => {
           console.log(err)
+          this.isFinished = true
         })
       }).catch(err => {
         console.log(err)
+        this.isFinished = true
       })
     } else {
       this.bot.dig(block).then(() => {
         this.isFinished = true
       }).catch(err => {
         console.log(err)
+        this.isFinished = true
       })
     }
   }
