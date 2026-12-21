@@ -31,17 +31,17 @@ export class BehaviorPlaceBlock implements StateBehavior {
   onStateEntered (): void {
     if (this.targets.item == null) return
 
-    this.bot.equip(this.targets.item, 'hand').catch(err => {
-      console.log(err)
-    })
+    this.bot.equip(this.targets.item, 'hand').then(() => {
+      if (this.targets.position == null) return
+      if (this.targets.blockFace == null) return
 
-    if (this.targets.position == null) return
-    if (this.targets.blockFace == null) return
+      const block = this.bot.blockAt(this.targets.position)
+      if (block == null || !this.bot.canSeeBlock(block)) return
 
-    const block = this.bot.blockAt(this.targets.position)
-    if (block == null || !this.bot.canSeeBlock(block)) return
-
-    this.bot.placeBlock(block, this.targets.blockFace).catch(err => {
+      this.bot.placeBlock(block, this.targets.blockFace).catch(err => {
+        console.log(err)
+      })
+    }).catch(err => {
       console.log(err)
     })
   }

@@ -163,11 +163,13 @@ export abstract class AbstractBehaviorInventory implements StateBehavior {
   isHelmet (item: Item): boolean {
     const id = item.type
 
-    if (id === this.mcData.itemsByName.leather_helmet.id) return true
-    if (id === this.mcData.itemsByName.iron_helmet.id) return true
-    if (id === this.mcData.itemsByName.golden_helmet.id) return true
-    if (id === this.mcData.itemsByName.diamond_helmet.id) return true
-    if (id === this.mcData.itemsByName.turtle_helmet.id) return true
+    if (id === this.mcData.itemsByName.leather_helmet?.id) return true
+    if (id === this.mcData.itemsByName.iron_helmet?.id) return true
+    if (id === this.mcData.itemsByName.golden_helmet?.id) return true
+    if (id === this.mcData.itemsByName.chainmail_helmet?.id) return true
+    if (id === this.mcData.itemsByName.diamond_helmet?.id) return true
+    if (id === this.mcData.itemsByName.netherite_helmet?.id) return true
+    if (id === this.mcData.itemsByName.turtle_helmet?.id) return true
 
     return false
   }
@@ -182,10 +184,12 @@ export abstract class AbstractBehaviorInventory implements StateBehavior {
   isChestplate (item: Item): boolean {
     const id = item.type
 
-    if (id === this.mcData.itemsByName.leather_chestplate.id) return true
-    if (id === this.mcData.itemsByName.iron_chestplate.id) return true
-    if (id === this.mcData.itemsByName.golden_chestplate.id) return true
-    if (id === this.mcData.itemsByName.diamond_chestplate.id) return true
+    if (id === this.mcData.itemsByName.leather_chestplate?.id) return true
+    if (id === this.mcData.itemsByName.iron_chestplate?.id) return true
+    if (id === this.mcData.itemsByName.golden_chestplate?.id) return true
+    if (id === this.mcData.itemsByName.chainmail_chestplate?.id) return true
+    if (id === this.mcData.itemsByName.diamond_chestplate?.id) return true
+    if (id === this.mcData.itemsByName.netherite_chestplate?.id) return true
 
     return false
   }
@@ -200,10 +204,12 @@ export abstract class AbstractBehaviorInventory implements StateBehavior {
   isLeggings (item: Item): boolean {
     const id = item.type
 
-    if (id === this.mcData.itemsByName.leather_leggings.id) return true
-    if (id === this.mcData.itemsByName.iron_leggings.id) return true
-    if (id === this.mcData.itemsByName.golden_leggings.id) return true
-    if (id === this.mcData.itemsByName.diamond_leggings.id) return true
+    if (id === this.mcData.itemsByName.leather_leggings?.id) return true
+    if (id === this.mcData.itemsByName.iron_leggings?.id) return true
+    if (id === this.mcData.itemsByName.golden_leggings?.id) return true
+    if (id === this.mcData.itemsByName.chainmail_leggings?.id) return true
+    if (id === this.mcData.itemsByName.diamond_leggings?.id) return true
+    if (id === this.mcData.itemsByName.netherite_leggings?.id) return true
 
     return false
   }
@@ -218,10 +224,12 @@ export abstract class AbstractBehaviorInventory implements StateBehavior {
   isBoots (item: Item): boolean {
     const id = item.type
 
-    if (id === this.mcData.itemsByName.leather_boots.id) return true
-    if (id === this.mcData.itemsByName.iron_boots.id) return true
-    if (id === this.mcData.itemsByName.golden_boots.id) return true
-    if (id === this.mcData.itemsByName.diamond_boots.id) return true
+    if (id === this.mcData.itemsByName.leather_boots?.id) return true
+    if (id === this.mcData.itemsByName.iron_boots?.id) return true
+    if (id === this.mcData.itemsByName.golden_boots?.id) return true
+    if (id === this.mcData.itemsByName.chainmail_boots?.id) return true
+    if (id === this.mcData.itemsByName.diamond_boots?.id) return true
+    if (id === this.mcData.itemsByName.netherite_boots?.id) return true
 
     return false
   }
@@ -239,44 +247,44 @@ export abstract class AbstractBehaviorInventory implements StateBehavior {
 
     const id = item.type
 
-    if (id === this.mcData.itemsByName.bow.id) return true
-    if (id === this.mcData.itemsByName.egg.id) return true
-    if (id === this.mcData.itemsByName.lingering_potion.id) return true
-    if (id === this.mcData.itemsByName.snowball.id) return true
-    if (id === this.mcData.itemsByName.splash_potion.id) return true
-    if (id === this.mcData.itemsByName.trident.id) return true
-    if (id === this.mcData.itemsByName.crossbow.id) return true
+    if (id === this.mcData.itemsByName.bow?.id) return true
+    if (id === this.mcData.itemsByName.egg?.id) return true
+    if (id === this.mcData.itemsByName.lingering_potion?.id) return true
+    if (id === this.mcData.itemsByName.snowball?.id) return true
+    if (id === this.mcData.itemsByName.splash_potion?.id) return true
+    if (id === this.mcData.itemsByName.trident?.id) return true
+    if (id === this.mcData.itemsByName.crossbow?.id) return true
 
-    if (id === this.mcData.itemsByName.bucket.id) return true
-    if (id === this.mcData.itemsByName.ender_pearl.id) return true
-    if (id === this.mcData.itemsByName.fishing_rod.id) return true
-    if (id === this.mcData.itemsByName.flint_and_steel.id) return true
-    if (id === this.mcData.itemsByName.lead.id) return true
-    if (id === this.mcData.itemsByName.shears.id) return true
-    if (id === this.mcData.itemsByName.shield.id) return true
-    if (id === this.mcData.itemsByName.potion.id) return true
-    if (id === this.mcData.itemsByName.totem_of_undying.id) return true
+    if (id === this.mcData.itemsByName.bucket?.id) return true
+    if (id === this.mcData.itemsByName.ender_pearl?.id) return true
+    if (id === this.mcData.itemsByName.fishing_rod?.id) return true
+    if (id === this.mcData.itemsByName.flint_and_steel?.id) return true
+    if (id === this.mcData.itemsByName.lead?.id) return true
+    if (id === this.mcData.itemsByName.shears?.id) return true
+    if (id === this.mcData.itemsByName.shield?.id) return true
+    if (id === this.mcData.itemsByName.potion?.id) return true
+    if (id === this.mcData.itemsByName.totem_of_undying?.id) return true
 
-    if (id === this.mcData.itemsByName.stone_hoe.id) return true
-    if (id === this.mcData.itemsByName.iron_hoe.id) return true
-    if (id === this.mcData.itemsByName.golden_hoe.id) return true
-    if (id === this.mcData.itemsByName.diamond_hoe.id) return true
+    if (id === this.mcData.itemsByName.stone_hoe?.id) return true
+    if (id === this.mcData.itemsByName.iron_hoe?.id) return true
+    if (id === this.mcData.itemsByName.golden_hoe?.id) return true
+    if (id === this.mcData.itemsByName.diamond_hoe?.id) return true
 
-    if (id === this.mcData.itemsByName.stone_shovel.id) return true
-    if (id === this.mcData.itemsByName.iron_shovel.id) return true
-    if (id === this.mcData.itemsByName.golden_shovel.id) return true
-    if (id === this.mcData.itemsByName.diamond_shovel.id) return true
+    if (id === this.mcData.itemsByName.stone_shovel?.id) return true
+    if (id === this.mcData.itemsByName.iron_shovel?.id) return true
+    if (id === this.mcData.itemsByName.golden_shovel?.id) return true
+    if (id === this.mcData.itemsByName.diamond_shovel?.id) return true
 
-    if (id === this.mcData.itemsByName.stone_axe.id) return true
-    if (id === this.mcData.itemsByName.iron_axe.id) return true
-    if (id === this.mcData.itemsByName.golden_axe.id) return true
-    if (id === this.mcData.itemsByName.diamond_axe.id) return true
+    if (id === this.mcData.itemsByName.stone_axe?.id) return true
+    if (id === this.mcData.itemsByName.iron_axe?.id) return true
+    if (id === this.mcData.itemsByName.golden_axe?.id) return true
+    if (id === this.mcData.itemsByName.diamond_axe?.id) return true
 
-    if (id === this.mcData.itemsByName.map.id) return true
-    if (id === this.mcData.itemsByName.clock.id) return true
-    if (id === this.mcData.itemsByName.compass.id) return true
+    if (id === this.mcData.itemsByName.map?.id) return true
+    if (id === this.mcData.itemsByName.clock?.id) return true
+    if (id === this.mcData.itemsByName.compass?.id) return true
 
-    if (id === this.mcData.itemsByName.firework_rocket.id) return true
+    if (id === this.mcData.itemsByName.firework_rocket?.id) return true
 
     return false
   }
