@@ -50,14 +50,15 @@ export class BehaviorFindBlock implements StateBehavior {
   onStateEntered (): void {
     this.targets.position = this.bot.findBlock({
       matching: (block: Block) => this.matchesBlock(block),
-      maxDistance: this.maxDistance
+      maxDistance: this.maxDistance,
+      useExtraInfo: this.preventXRay ? (block: Block) => this.bot.canSeeBlock(block) : false
     })?.position
   }
 
   private matchesBlock (block: Block): boolean {
     if (!this.blocks.includes(block.type)) { return false }
 
-    if (this.preventXRay) {
+    if (this.preventXRay && block.position != null) {
       if (!this.bot.canSeeBlock(block)) { return false }
     }
 
