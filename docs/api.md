@@ -486,7 +486,21 @@ If the target item is undefined or cannot be equipped for any reason, this behav
 Class Name: **BehaviorFindBlock** <br />
 Type: **Passive**
 
-This behavior can be used to find a nearby block, of a given type, around the bot and store it's location as specified by ([Target `targets.position`](#13-targets)).
+This behavior searches around the bot for the nearest block matching any block ID in `blocks` and assigns its `Vec3` coordinates to ([Target `targets.position`](#13-targets)). If no matching block is found within range, `targets.position` is set to `undefined`.
+
+Configuration fields on `BehaviorFindBlock`:
+
+* `blocks` (`number[]`, default `[]`) — List of numeric block IDs to search for (for example, `mcData.blocksByName.oak_log.id`).
+* `maxDistance` (`number`, default `32`) — Maximum search radius in blocks around the bot.
+* `preventXRay` (`boolean`, default `false`) — When `true`, ignores blocks that the bot cannot directly see via `bot.canSeeBlock(block)`.
+
+```js
+const mcData = require('minecraft-data')(bot.version)
+const findBlock = new BehaviorFindBlock(bot, targets)
+findBlock.blocks = [mcData.blocksByName.oak_log.id, mcData.blocksByName.birch_log.id]
+findBlock.maxDistance = 32
+findBlock.preventXRay = true
+```
 
 ### 3.9. Find Interact Position
 
